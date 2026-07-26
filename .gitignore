@@ -14,10 +14,11 @@ __pycache__/
 .env.*
 
 # Backend Server User Data and Images
-backend/user_data/
+.backend/user_data/
 backend/captured_images/
 
-
+user_data/
+captured_images/
 
 # React/Node builds and dependencies
 node_modules/
